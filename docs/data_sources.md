@@ -16,3 +16,8 @@
 - Rwanda grid emission factor: IFI Harmonized Grid Factors v2.0 (UNFCCC), CDM standardized baseline ASB0017, IEA
 
 All values in `data/inventory` are marked "to verify against paper" until they have been checked against the original publications.
+
+## Notes on the inventory
+- The listed components add up to 8.649 kg. Wang et al. state a pack mass of 8.73 kg. The source does not explain the 0.08 kg difference.
+- NIST TN 2370 labels the binder as "Polyvinylidene chloride (PVDF)". PVDF is polyvinylidene fluoride, so the fluoride form is used here.
+- The new-battery inventory is for an EV power battery pack (it includes a cooling pipe). It is used as a proxy for a new stationary pack.
