@@ -1,0 +1,18 @@
+# Data sources
+
+## Battery inventory
+- Wang et al. (2022), Journal of Environmental Management. Bill of materials and energy use for a 1 kWh LFP pack, and the inventory for repurposing a used pack. DOI: 10.1016/j.jenvman.2022.115083
+- Lai et al. (2024), Science of the Total Environment. Used as a cross-check, especially for manufacturing electricity (60.8 kWh per kWh against 15.54 kWh in Wang et al.). DOI: 10.1016/j.scitotenv.2024.175123
+- NIST Technical Note 2370 and its supplement, which compile published LFP inventories. Supplement DOI: 10.6028/NIST.TN.2370sup1 (not stored in this repository)
+
+## Background data and method
+- ELCD 3.2 database, openLCA Nexus (free)
+- openLCA LCIA Methods 2.8.2, IPCC 2013 GWP 100a
+- openLCA 2.7.1
+
+## Planned (not yet used)
+- NREL BLAST-Lite, for battery degradation in first and second life
+- NASA POWER hourly temperature (T2M) for Kampala and Kigali
+- Rwanda grid emission factor: IFI Harmonized Grid Factors v2.0 (UNFCCC), CDM standardized baseline ASB0017, IEA
+
+All values in `data/inventory` are marked "to verify against paper" until they have been checked against the original publications.
