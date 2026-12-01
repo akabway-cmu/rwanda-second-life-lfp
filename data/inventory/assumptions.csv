@@ -1,0 +1,6 @@
+parameter,new_battery,second_life_battery,unit,source
+usable_capacity,1.0,0.8,kWh per kWh rated,"New: rated capacity by definition. Second life: Fraunhofer LBF, EV batteries retire at 80-90% state of health; lower end used"
+cycle_life,6000,,cycles,"New: Pylontech US5000 manufacturer datasheet (PY21US05-1), more than 6,000 cycles at 25 C. Second life: no verified source; break-even value calculated instead"
+depth_of_discharge,0.95,0.95,fraction,"Pylontech US5000 manufacturer datasheet. Second life set equal to new; no verified source shows a different value"
+round_trip_efficiency,0.85,0.85,fraction,"NREL Annual Technology Baseline 2025, utility-scale battery storage. Second life set equal to new"
+grid_emission_factor_rwanda,0.354,0.354,kg CO2-eq per kWh,"Ember via Our World in Data, Rwanda 2024 = 353.98 g CO2-eq/kWh. Sensitivity range 2018-2024: 0.247 to 0.390"
