@@ -1,7 +1,7 @@
 item,amount,unit,source,status,elcd_process
-electricity for testing and repurposing,2.17,kWh,Wang et al. 2022,matches NIST TN 2370 Sup1,
-replacement cells,0.82,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-aluminium,0.11,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-copper,0.038,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-polypropylene,0.35,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-transport of used pack (Kampala to Kigali),,tkm,own estimate,to fill: distance x pack mass,
+electricity for testing and repurposing,2.17,kWh,Wang et al. 2022,matches NIST TN 2370 Sup1,"use Rwanda grid factor (Ember, 0.354 kg CO2-eq/kWh), not ELCD"
+replacement cells,0.82,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"new cell production (same inventory as new pack, scaled to 0.82 kg)"
+aluminium,0.11,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Aluminium sheet, production mix, at plant, primary… (proxy)"
+copper,0.038,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Copper wire, consumption mix, at plant… (proxy)"
+polypropylene,0.35,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Polypropylene granulate (PP), production mix, at plant…"
+transport of used pack (Kampala to Kigali),,tkm,own estimate,to fill: distance x pack mass,"lorry transport process from ELCD Transport services (to choose)"

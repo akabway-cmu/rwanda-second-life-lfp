@@ -1,19 +1,19 @@
 component,material,amount,unit,source,status,elcd_process
-cathode,lithium iron phosphate (LFP),2.66,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-cathode,aluminium foil,0.67,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-cathode,binder (PVDF),0.12,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-anode,graphite,1.15,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-anode,copper foil,0.99,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-anode,binder (SBR),0.58,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-electrolyte,lithium hexafluorophosphate (LiPF6),0.27,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-electrolyte,dimethyl carbonate (DMC),0.23,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-electrolyte,ethylene carbonate (EC),0.65,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-electrolyte,diethyl carbonate (DEC),0.21,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-electrolyte,ethyl methyl carbonate (EMC),0.63,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-other,separator (polypropylene),0.035,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-other,aluminium (cooling pipe),0.033,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-other,aluminium (non-cell components),0.033,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-other,copper,0.038,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-other,polypropylene,0.35,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,
-manufacturing energy,electricity,15.54,kWh,Wang et al. 2022,matches NIST TN 2370 Sup1,
-manufacturing energy,natural gas,22.13,MJ,Wang et al. 2022,matches NIST TN 2370 Sup1,
+cathode,lithium iron phosphate (LFP),2.66,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+cathode,aluminium foil,0.67,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Aluminium sheet, production mix, at plant, primary… (proxy for foil)"
+cathode,binder (PVDF),0.12,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+anode,graphite,1.15,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+anode,copper foil,0.99,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Copper sheet, consumption mix, at plant… (proxy for foil)"
+anode,binder (SBR),0.58,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+electrolyte,lithium hexafluorophosphate (LiPF6),0.27,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+electrolyte,dimethyl carbonate (DMC),0.23,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+electrolyte,ethylene carbonate (EC),0.65,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+electrolyte,diethyl carbonate (DEC),0.21,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+electrolyte,ethyl methyl carbonate (EMC),0.63,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,not in ELCD
+other,separator (polypropylene),0.035,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Polypropylene granulate (PP), production mix, at plant… (proxy, film forming not included)"
+other,aluminium (cooling pipe),0.033,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Aluminium extrusion profile, production mix, at plant…"
+other,aluminium (non-cell components),0.033,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Aluminium sheet, production mix, at plant, primary… (proxy)"
+other,copper,0.038,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Copper wire, consumption mix, at plant… (proxy)"
+other,polypropylene,0.35,kg,Wang et al. 2022,matches NIST TN 2370 Sup1,"Polypropylene granulate (PP), production mix, at plant…"
+manufacturing energy,electricity,15.54,kWh,Wang et al. 2022,matches NIST TN 2370 Sup1,"Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV - EU-27 (proxy for China)"
+manufacturing energy,natural gas,22.13,MJ,Wang et al. 2022,matches NIST TN 2370 Sup1,"Process steam from natural gas, consumption mix, at plant, heat plant, MJ - EU-27 (proxy)"
