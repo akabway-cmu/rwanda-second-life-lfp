@@ -1,0 +1,30 @@
+system,process,kg_co2e,share_of_total
+"LFP battery pack, 1 kWh, new","Graphite, synthetic, GREET 2025 Rev1",12.8892,0.290
+"LFP battery pack, 1 kWh, new","LFP cathode material (solid state), GREET 2025 Rev1",11.7306,0.264
+"LFP battery pack, 1 kWh, new","Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",7.3281,0.165
+"LFP battery pack, 1 kWh, new","LiPF6, GREET 2025 Rev1",2.5998,0.058
+"LFP battery pack, 1 kWh, new","Polybutadiene granulate (PB), production mix, at plant",2.3054,0.052
+"LFP battery pack, 1 kWh, new","Aluminium sheet, production mix, at plant, primary production, aluminium semi-finished sheet product, including primary production, transformation and recycling",2.2697,0.051
+"LFP battery pack, 1 kWh, new","Process steam from natural gas, consumption mix, at plant, heat plant, MJ",1.6256,0.037
+"LFP battery pack, 1 kWh, new","Dimethyl carbonate, GREET 2025 Rev1",1.3642,0.031
+"LFP battery pack, 1 kWh, new","Copper sheet, consumption mix, at plant, technology mix, 0,6 mm thickness",0.9755,0.022
+"LFP battery pack, 1 kWh, new","Polypropylene granulate (PP), production mix, at plant",0.7819,0.018
+"LFP battery pack, 1 kWh, new","PVDF binder, GREET 2025 Rev1",0.2456,0.006
+"LFP battery pack, 1 kWh, new","Ethylene carbonate, GREET 2025 Rev1",0.2230,0.005
+"LFP battery pack, 1 kWh, new","Aluminium extrusion profile, production mix, at plant, primary production, aluminium semi-finished extrusion product, including primary production, transformation and   recycling",0.0812,0.002
+"LFP battery pack, 1 kWh, new","Copper wire, consumption mix, at plant, technology mix, cross section 1 mmy",0.0303,0.001
+"LFP battery pack, 1 kWh, repurposed for second life","Graphite, synthetic, GREET 2025 Rev1",1.2220,0.201
+"LFP battery pack, 1 kWh, repurposed for second life","LFP cathode material (solid state), GREET 2025 Rev1",1.1122,0.183
+"LFP battery pack, 1 kWh, repurposed for second life","Polypropylene granulate (PP), production mix, at plant",0.7849,0.129
+"LFP battery pack, 1 kWh, repurposed for second life","Electricity, Rwanda grid, Ember 2024",0.7682,0.126
+"LFP battery pack, 1 kWh, repurposed for second life","Electricity grid mix 1kV-60kV, consumption mix, at consumer, AC, 1kV - 60kV",0.6948,0.114
+"LFP battery pack, 1 kWh, repurposed for second life","Aluminium sheet, production mix, at plant, primary production, aluminium semi-finished sheet product, including primary production, transformation and recycling",0.5703,0.094
+"LFP battery pack, 1 kWh, repurposed for second life","LiPF6, GREET 2025 Rev1",0.2465,0.041
+"LFP battery pack, 1 kWh, repurposed for second life","Polybutadiene granulate (PB), production mix, at plant",0.2186,0.036
+"LFP battery pack, 1 kWh, repurposed for second life","Process steam from natural gas, consumption mix, at plant, heat plant, MJ",0.1541,0.025
+"LFP battery pack, 1 kWh, repurposed for second life","Dimethyl carbonate, GREET 2025 Rev1",0.1293,0.021
+"LFP battery pack, 1 kWh, repurposed for second life","Copper sheet, consumption mix, at plant, technology mix, 0,6 mm thickness",0.0925,0.015
+"LFP battery pack, 1 kWh, repurposed for second life","Copper wire, consumption mix, at plant, technology mix, cross section 1 mmy",0.0332,0.005
+"LFP battery pack, 1 kWh, repurposed for second life","PVDF binder, GREET 2025 Rev1",0.0233,0.004
+"LFP battery pack, 1 kWh, repurposed for second life","Ethylene carbonate, GREET 2025 Rev1",0.0211,0.003
+"LFP battery pack, 1 kWh, repurposed for second life","Aluminium extrusion profile, production mix, at plant, primary production, aluminium semi-finished extrusion product, including primary production, transformation and   recycling",0.0077,0.001
