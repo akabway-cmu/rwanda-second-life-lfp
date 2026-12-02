@@ -21,3 +21,10 @@ All values in `data/inventory` are marked "to verify against paper" until they h
 - The listed components add up to 8.649 kg. Wang et al. state a pack mass of 8.73 kg. The source does not explain the 0.08 kg difference.
 - NIST TN 2370 labels the binder as "Polyvinylidene chloride (PVDF)". PVDF is polyvinylidene fluoride, so the fluoride form is used here.
 - The new-battery inventory is for an EV power battery pack (it includes a cooling pipe). It is used as a proxy for a new stationary pack.
+
+
+## GREET emission factors
+- Argonne National Laboratory, R&D GREET 2 (Vehicle-Cycle Model), 2025 Rev1, released May 2026. https://greet.anl.gov
+- Values are GHGs in grams per short ton (907.185 kg), converted to kg CO2-eq per kg. Sheet and cell for each value are in data/inventory/greet_emission_factors.csv.
+- Licence: Creative Commons Attribution-NonCommercial 4.0 (modified), see https://greet.anl.gov/copyright
+- GREET uses its default production assumptions, mostly US. Battery production in China likely has higher emissions, so these factors may understate the impact of a new battery.

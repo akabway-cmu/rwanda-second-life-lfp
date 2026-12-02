@@ -1,0 +1,11 @@
+material,greet_material,kg_co2e_per_kg,greet_sheet,greet_cell,greet_value_g_per_short_ton,note
+LFP cathode (base),LFP: Solid State (LiFePO4),4.410,Other_Cathodes,V139,4000727.1,base case; lower of two GREET routes so the result is conservative
+LFP cathode (sensitivity),LFP: Hydrothermal (LiFePO4),9.140,Other_Cathodes,P139,8291776.1,sensitivity case
+graphite,Synthetic graphite (Total),11.208,Anode,B162,10168061.7,
+PVDF binder,PVDF,2.047,Battery_Materials,B108,1857388.1,
+LiPF6,LiPF6,9.629,Battery_Materials,D108,8735549.1,
+ethylene carbonate (EC),Ethylene Carbonate,0.343,Battery_Materials,F108,311434.6,
+dimethyl carbonate (DMC),Dimethyl Carbonate,1.275,Battery_Materials,H108,1156748.6,
+diethyl carbonate (DEC),Dimethyl Carbonate (proxy),1.275,Battery_Materials,H108,1156748.6,not in GREET; DMC used as proxy
+ethyl methyl carbonate (EMC),Dimethyl Carbonate (proxy),1.275,Battery_Materials,H108,1156748.6,not in GREET; DMC used as proxy
+SBR binder,not in GREET,,,,,use ELCD Polybutadiene granulate (PB) as proxy
