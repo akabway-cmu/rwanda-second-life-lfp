@@ -13,7 +13,7 @@ Is it better for the climate to reuse retired electric motorcycle LFP batteries 
 
 A repurposed pack (80% of original capacity) must last at least about **1,026 cycles** in second life to match a new battery per MWh delivered. This break-even value is calculated because no verified source gives the actual second-life cycle life. It will be estimated later with NREL BLAST-Lite.
 
-Per MWh delivered by a new battery, charging losses priced at the Rwanda grid factor (62.5 kg CO2-eq) are much larger than battery production (7.8 kg CO2-eq). How the battery is charged (grid or solar) is therefore the most important sensitivity to test.
+Per MWh delivered, charging losses on the Rwanda grid (62.5 kg CO2-eq) are much larger than battery production (7.8 kg CO2-eq). When both batteries are equally efficient, these losses cancel and the break-even stays at about 1,026 cycles. But if a second-life pack is even 2 percentage points less efficient than a new one, grid-charged second life never breaks even, while solar-charged second life breaks even at about 1,200 cycles. The round-trip efficiency of retired packs is therefore the key unknown. See `results/sensitivity/`.
 
 Graphite (12.9) and LFP cathode material (11.7) are the largest contributors to the new pack. See `results/openlca/gwp_contributions.csv`.
 

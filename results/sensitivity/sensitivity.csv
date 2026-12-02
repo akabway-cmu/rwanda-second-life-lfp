@@ -1,0 +1,14 @@
+group,case,new_battery_kg_co2e_per_mwh,break_even_second_life_cycles,changes
+Base,"Base: grid charging, equal efficiency",70.3,1026,none
+Charging source,Solar charging (PV median),15.0,1026,charge=0.041
+Charging source,"Grid factor low (2020, 0.247)",51.4,1026,charge=0.247
+Charging source,"Grid factor high (2018, 0.390)",76.6,1026,charge=0.39
+Efficiency,"Efficiency 0.80, both",96.3,1026,rte_new=0.8; rte_sl=0.8
+Efficiency,"Efficiency 0.95, both",26.4,1026,rte_new=0.95; rte_sl=0.95
+Second-life efficiency,"Second life 2 points less efficient, grid",70.3,never,rte_sl=0.83
+Second-life efficiency,"Second life 5 points less efficient, grid",70.3,never,rte_sl=0.8
+Second-life efficiency,"Second life 2 points less efficient, solar",15.0,1205,rte_sl=0.83; charge=0.041
+Second-life efficiency,"Second life 5 points less efficient, solar",15.0,1672,rte_sl=0.8; charge=0.041
+Materials,LFP made by hydrothermal route,72.5,956,new_prod=57.03; sl_prod=7.272
+Capacity,Second-life capacity 0.7,70.3,1172,cap_sl=0.7
+Capacity,Second-life capacity 0.9,70.3,912,cap_sl=0.9

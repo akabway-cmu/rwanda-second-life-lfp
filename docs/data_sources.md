@@ -28,3 +28,7 @@ All values in `data/inventory` are marked "to verify against paper" until they h
 - Values are GHGs in grams per short ton (907.185 kg), converted to kg CO2-eq per kg. Sheet and cell for each value are in data/inventory/greet_emission_factors.csv.
 - Licence: Creative Commons Attribution-NonCommercial 4.0 (modified), see https://greet.anl.gov/copyright
 - GREET uses its default production assumptions, mostly US. Battery production in China likely has higher emissions, so these factors may understate the impact of a new battery.
+
+
+## Solar PV life cycle emissions (sensitivity)
+- IPCC (2014), Climate Change 2014: Mitigation of Climate Change, WGIII AR5, Annex III, Table A.III.2. Rooftop solar PV: 26 / 41 / 60 g CO2-eq per kWh (min / median / max).
